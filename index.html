@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>தூய தமிழ் பெயர் சூட்டி — Tamil Name &amp; Nakshatra Generator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans+Tamil:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css?v=15" />
+</head>
+<body>
+  <div class="page-bg"></div>
+
+  <header class="hero">
+    <div class="container">
+      <div class="hero-badge">சங்கத் தமிழ் &bull; தூய தமிழ் பெயர் மரபு</div>
+      <h1>தூய தமிழ் பெயர் சூட்டி</h1>
+      <p class="hero-subtitle">
+        Authentic Tamil &amp; Sangam Literature Name Generator by Starting Character or Nakshatra
+      </p>
+    </div>
+  </header>
+
+  <main class="container main-grid">
+    <!-- Input / Configuration Card -->
+    <section class="card config-card" aria-labelledby="config-heading">
+      <div class="card-header">
+        <h2 id="config-heading">Name Preferences</h2>
+        <span class="pill-tag">Strict Phonetic Match</span>
+      </div>
+
+      <!-- Mode Switcher: Starting Character vs Nakshatra + DOB -->
+      <div class="mode-tabs" role="tablist" aria-label="Selection Mode">
+        <button
+          type="button"
+          class="mode-tab active"
+          id="tab-character"
+          role="tab"
+          aria-selected="true"
+          data-mode="character"
+        >
+          Starting Character (முதல் எழுத்து)
+        </button>
+        <button
+          type="button"
+          class="mode-tab"
+          id="tab-nakshatra"
+          role="tab"
+          aria-selected="false"
+          data-mode="nakshatra"
+        >
+          Nakshatra &amp; DOB (நட்சத்திரம்)
+        </button>
+      </div>
+
+      <form id="generator-form" novalidate>
+        <!-- Panel 1: Direct Starting Character -->
+        <div id="panel-character" class="mode-panel active">
+          <div class="field-group">
+            <label for="char-input">
+              Starting Tamil Character <span class="required">*</span>
+            </label>
+            <div class="char-input-row">
+              <input
+                type="text"
+                id="char-input"
+                name="charInput"
+                placeholder="e.g., தா, அ, க, தி, ம"
+                value="தா"
+                maxlength="6"
+                autocomplete="off"
+              />
+              <button type="button" id="clear-char-btn" class="btn-ghost" title="Clear character">
+                Clear
+              </button>
+            </div>
+            <p class="field-hint">
+              Exact vowel diacritic is matched (e.g., <strong>தா</strong> generates தா... names only, not த... or தி...).
+            </p>
+          </div>
+
+          <div class="field-group">
+            <span class="sub-label">Quick Pick Popular Characters</span>
+            <div class="quick-chars" id="quick-chars">
+              <button type="button" class="char-chip" data-char="அ">அ</button>
+              <button type="button" class="char-chip" data-char="ஆ">ஆ</button>
+              <button type="button" class="char-chip" data-char="இ">இ</button>
+              <button type="button" class="char-chip" data-char="உ">உ</button>
+              <button type="button" class="char-chip" data-char="க">க</button>
+              <button type="button" class="char-chip" data-char="கா">கா</button>
+              <button type="button" class="char-chip" data-char="கி">கி</button>
+              <button type="button" class="char-chip" data-char="கு">கு</button>
+              <button type="button" class="char-chip" data-char="ச">ச</button>
+              <button type="button" class="char-chip" data-char="சி">சி</button>
+              <button type="button" class="char-chip" data-char="சு">சு</button>
+              <button type="button" class="char-chip" data-char="த">த</button>
+              <button type="button" class="char-chip active" data-char="தா">தா</button>
+              <button type="button" class="char-chip" data-char="தி">தி</button>
+              <button type="button" class="char-chip" data-char="து">து</button>
+              <button type="button" class="char-chip" data-char="ந">ந</button>
+              <button type="button" class="char-chip" data-char="நி">நி</button>
+              <button type="button" class="char-chip" data-char="ப">ப</button>
+              <button type="button" class="char-chip" data-char="பா">பா</button>
+              <button type="button" class="char-chip" data-char="ம">ம</button>
+              <button type="button" class="char-chip" data-char="மா">மா</button>
+              <button type="button" class="char-chip" data-char="மு">மு</button>
+              <button type="button" class="char-chip" data-char="வ">வ</button>
+              <button type="button" class="char-chip" data-char="வா">வா</button>
+              <button type="button" class="char-chip" data-char="வி">வி</button>
+              <button type="button" class="char-chip" data-char="வே">வே</button>
+              <button type="button" class="char-chip" data-char="எ">எ</button>
+              <button type="button" class="char-chip" data-char="ஏ">ஏ</button>
+              <button type="button" class="char-chip" data-char="ஐ">ஐ</button>
+              <button type="button" class="char-chip" data-char="ஓ">ஓ</button>
+              <button type="button" class="char-chip" data-char="கீ">கீ</button>
+              <button type="button" class="char-chip" data-char="கே">கே</button>
+              <button type="button" class="char-chip" data-char="கோ">கோ</button>
+              <button type="button" class="char-chip" data-char="சா">சா</button>
+              <button type="button" class="char-chip" data-char="சே">சே</button>
+              <button type="button" class="char-chip" data-char="சோ">சோ</button>
+              <button type="button" class="char-chip" data-char="தே">தே</button>
+              <button type="button" class="char-chip" data-char="தோ">தோ</button>
+              <button type="button" class="char-chip" data-char="நா">நா</button>
+              <button type="button" class="char-chip" data-char="பு">பு</button>
+              <button type="button" class="char-chip" data-char="பூ">பூ</button>
+              <button type="button" class="char-chip" data-char="மே">மே</button>
+              <button type="button" class="char-chip" data-char="மோ">மோ</button>
+              <button type="button" class="char-chip" data-char="யா">யா</button>
+              <button type="button" class="char-chip" data-char="யு">யு</button>
+              <button type="button" class="char-chip" data-char="ரு">ரு</button>
+              <button type="button" class="char-chip" data-char="ரே">ரே</button>
+              <button type="button" class="char-chip" data-char="ரோ">ரோ</button>
+            </div>
+          </div>
+
+          <details class="alphabet-explorer">
+            <summary>Explore All 247 Tamil Letters (13 உயிர்/ஆய்தம் &bull; 18 மெய் &bull; 216 உயிர்மெய்)</summary>
+            <div class="alphabet-section">
+              <div class="alphabet-title">12 உயிர் + 1 ஆய்தம் (13)</div>
+              <div class="alphabet-grid" id="uyir-grid"></div>
+            </div>
+            <div class="alphabet-section">
+              <div class="alphabet-title">18 மெய் (18 Consonants)</div>
+              <div class="alphabet-grid" id="mei-grid"></div>
+            </div>
+            <div class="alphabet-section">
+              <div class="alphabet-title">216 உயிர்மெய் (18 &times; 12 Matrix)</div>
+              <div class="alphabet-grid uyirmei-grid" id="uyirmei-grid"></div>
+            </div>
+          </details>
+        </div>
+
+        <!-- Panel 2: Nakshatra & Date of Birth -->
+        <div id="panel-nakshatra" class="mode-panel">
+          <div class="two-col">
+            <div class="field-group">
+              <label for="dob-input">Date of Birth (பிறந்த தேதி)</label>
+              <input type="date" id="dob-input" name="dob" />
+              <p class="field-hint" id="dob-summary">
+                Optional: recorded with your shortlist &amp; export.
+              </p>
+            </div>
+
+            <div class="field-group">
+              <label for="nakshatra-select">
+                Nakshatra (நட்சத்திரம்) <span class="required">*</span>
+              </label>
+              <select id="nakshatra-select" name="nakshatra">
+                <option value="">-- Select Nakshatra --</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="nakshatra-syllables-box" id="nakshatra-syllables-box" hidden>
+            <div class="syllables-header">
+              <span id="nakshatra-label" class="syllables-title"></span>
+              <span class="syllables-sub">Click a starting character to select it:</span>
+            </div>
+            <div class="syllable-chips" id="syllable-chips"></div>
+          </div>
+        </div>
+
+        <!-- Common Filters -->
+        <div class="divider"></div>
+
+        <div class="three-col">
+          <div class="field-group">
+            <label for="gender-select">Gender</label>
+            <select id="gender-select" name="gender">
+              <option value="Any">Any</option>
+              <option value="Male" selected>Male</option>
+              <option value="Female">Female</option>
+              <option value="Unisex">Unisex</option>
+            </select>
+          </div>
+
+          <div class="field-group">
+            <label for="style-select">Style / Era</label>
+            <select id="style-select" name="style">
+              <option value="PureTamilSangam" selected>Pure Tamil, Sangam &amp; Thirukkural</option>
+              <option value="Thirukkural">Thirukkural (1330 Couplets)</option>
+              <option value="Pure Tamil">Pure Tamil (தூய தமிழ்)</option>
+              <option value="Sangam">Sangam Literature (18 Works)</option>
+              <option value="Modern">Modern</option>
+              <option value="Stylish">Stylish (Unique 2020s Trend)</option>
+              <option value="Murugan">Murugan &amp; Spiritual (முருகன்)</option>
+              <option value="All">All Styles</option>
+            </select>
+          </div>
+
+          <div class="field-group">
+            <label for="length-select">Letter Count (எழுத்து)</label>
+            <select id="length-select" name="length">
+              <option value="Any" selected>Any Length</option>
+              <option value="4-5">4 or 5 Letters</option>
+              <option value="3">3 Letters</option>
+              <option value="4">4 Letters</option>
+              <option value="5">5 Letters</option>
+              <option value="6">6 Letters</option>
+              <option value="7+">7+ Letters</option>
+            </select>
+          </div>
+
+          <div class="field-group">
+            <label for="quantity-input">Names at One Time</label>
+            <input
+              type="number"
+              id="quantity-input"
+              name="quantity"
+              min="1"
+              max="200"
+              value="10"
+            />
+            <div class="qty-presets">
+              <button type="button" class="qty-btn" data-qty="5">5</button>
+              <button type="button" class="qty-btn active" data-qty="10">10</button>
+              <button type="button" class="qty-btn" data-qty="25">25</button>
+              <button type="button" class="qty-btn" data-qty="50">50</button>
+              <button type="button" class="qty-btn" data-qty="100">100</button>
+              <button type="button" class="qty-btn" data-qty="200">200</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" class="btn-primary" id="generate-btn">
+            Generate Tamil Names
+          </button>
+          <button type="button" class="btn-secondary" id="shuffle-btn" title="Generate another set">
+            Shuffle / Regenerate
+          </button>
+          <button type="button" class="btn-secondary" id="clear-all-btn" title="Clear all input fields and results">
+            Clear All
+          </button>
+        </div>
+      </form>
+    </section>
+
+    <!-- Linguistic Notice Banner -->
+    <div id="linguistic-notice" class="notice-banner" role="status" hidden></div>
+
+    <!-- Results Section -->
+    <section class="card results-card" aria-labelledby="results-heading">
+      <div class="results-header">
+        <div>
+          <h2 id="results-heading">Generated Names</h2>
+          <p id="results-meta" class="results-meta">
+            Select a character or Nakshatra and click Generate.
+          </p>
+        </div>
+        <div class="export-actions">
+          <button type="button" id="shortlist-all-btn" class="btn-outline" disabled title="Store all shown names to Shortlist">
+            Shortlist All
+          </button>
+          <button type="button" id="clear-results-btn" class="btn-outline" disabled title="Clear currently shown names">
+            Clear
+          </button>
+          <button type="button" id="reset-history-btn" class="btn-outline" title="Clear stored seen-names history">
+            Clear History (0)
+          </button>
+          <button type="button" id="copy-json-btn" class="btn-outline" disabled>
+            Copy JSON
+          </button>
+          <button type="button" id="download-json-btn" class="btn-outline" disabled>
+            Download JSON
+          </button>
+          <button type="button" id="download-csv-btn" class="btn-outline" disabled>
+            Download CSV
+          </button>
+        </div>
+      </div>
+
+      <!-- View Tabs: Cards vs JSON -->
+      <div class="view-tabs">
+        <button type="button" class="view-tab active" data-view="cards">Cards View</button>
+        <button type="button" class="view-tab" data-view="json">Strict JSON View</button>
+        <button type="button" class="view-tab" data-view="favorites">
+          Shortlist (<span id="fav-count">0</span>)
+        </button>
+        <button type="button" class="view-tab" data-view="corpus">Sangam &amp; 1330 Kural</button>
+      </div>
+
+      <div id="cards-view" class="names-grid"></div>
+
+      <div id="json-view" class="json-panel" hidden>
+        <pre id="json-output"></pre>
+      </div>
+
+      <div id="favorites-view" class="names-grid" hidden></div>
+
+      <div id="corpus-view" class="corpus-panel" hidden></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>
+        Crafted with Tamil linguistic rules (தொல்காப்பியம் &amp; நன்னூல்) &bull;
+        Exact Uyir / Uyirmei phonetic matching
+      </p>
+    </div>
+  </footer>
+
+  <script src="tamil_corpus.js?v=15"></script>
+  <script src="app.js?v=15"></script>
+</body>
+</html>

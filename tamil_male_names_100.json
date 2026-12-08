@@ -1,0 +1,706 @@
+{
+  "input_character": "ரு, ரே, ரோ, தா",
+  "character_type": "Uyirmei",
+  "names": [
+    {
+      "tamil": "தாமன்",
+      "english": "Thaaman",
+      "gender": "Male",
+      "meaning": "One adorned with a garland; a Sangam-era chieftain",
+      "origin_tag": "Sangam"
+    },
+    {
+      "tamil": "தாயங்கண்ணன்",
+      "english": "Thaayankannan",
+      "gender": "Male",
+      "meaning": "Compassionate-eyed one; name of a Sangam-era poet",
+      "origin_tag": "Sangam"
+    },
+    {
+      "tamil": "தாயன்",
+      "english": "Thaayan",
+      "gender": "Male",
+      "meaning": "Nurturing and protective one",
+      "origin_tag": "Pure Tamil"
+    },
+    {
+      "tamil": "தாயவன்",
+      "english": "Thaayavan",
+      "gender": "Male",
+      "meaning": "Compassionate and benevolent person",
+      "origin_tag": "Pure Tamil"
+    },
+    {
+      "tamil": "தாயப்பன்",
+      "english": "Thaayappan",
+      "gender": "Male",
+      "meaning": "One who embodies both motherly care and fatherly strength",
+      "origin_tag": "Pure Tamil"
+    },
+    {
+      "tamil": "தாளன்",
+      "english": "Thaalan",
+      "gender": "Male",
+      "meaning": "Persevering and industrious one",
+      "origin_tag": "Pure Tamil"
+    },
+    {
+      "tamil": "தாள்வளவன்",
+      "english": "Thaalvalavan",
+      "gender": "Male",
+      "meaning": "Prosperous leader who excels through tireless effort",
+      "origin_tag": "Pure Tamil"
+    },
+    {
+      "tamil": "தாள்வேந்தன்",
+      "english": "Thaalvendhan",
+      "gender": "Male",
+      "meaning": "Sovereign known for steadfast perseverance",
+      "origin_tag": "Pure Tamil"
+    },
+    {
+      "tamil": "தாள்மன்னன்",
+      "english": "Thaalmannan",
+      "gender": "Male",
+      "meaning": "Ruler who stands firm in effort and duty",
+      "origin_tag": "Pure Tamil"
+    },
+    {
+      "tamil": "தாதையன்",
+      "english": "Thaadhaiyan",
+      "gender": "Male",
+      "meaning": "Respected elder or paternal figure",
+      "origin_tag": "Sangam"
+    },
+    {
+      "tamil": "தாமரைக்கண்ணன்",
+      "english": "Thaamaraikkannan",
+      "gender": "Male",
+      "meaning": "One with eyes as radiant and gentle as a lotus",
+      "origin_tag": "Pure Tamil"
+    },
+    {
+      "tamil": "தாமரைச்செல்வன்",
+      "english": "Thaamaraichelvan",
+      "gender": "Male",
+      "meaning": "Noble and prosperous one likened to the lotus",
+      "origin_tag": "Pure Tamil"
+    },
+    {
+      "tamil": "தாமரைவேந்தன்",
+      "english": "Thaamaraivendhan",
+      "gender": "Male",
+      "meaning": "Sovereign or king associated with the lotus",
+      "origin_tag": "Pure Tamil"
+    },
+    {
+      "tamil": "தாமரைக்கோ",
+      "english": "Thaamaraikko",
+      "gender": "Male",
+      "meaning": "Chief or ruler symbolized by the lotus",
+      "origin_tag": "Pure Tamil"
+    },
+    {
+      "tamil": "தாமரைமார்பன்",
+      "english": "Thaamaraimaarban",
+      "gender": "Male",
+      "meaning": "Valiant one whose chest is adorned with lotus garlands",
+      "origin_tag": "Pure Tamil"
+    },
+    {
+      "tamil": "தாமரைவளவன்",
+      "english": "Thaamaraivalavan",
+      "gender": "Male",
+      "meaning": "Bountiful ruler compared to a blooming lotus",
+      "origin_tag": "Pure Tamil"
+    },
+    {
+      "tamil": "தாமரைச்செழியன்",
+      "english": "Thaamaraichezhiyan",
+      "gender": "Male",
+      "meaning": "Flourishing and gracious leader like the lotus",
+      "origin_tag": "Pure Tamil"
+    },
+    {
+      "tamil": "தாமரைமாறன்",
+      "english": "Thaamaraimaaran",
+      "gender": "Male",
+      "meaning": "Steadfast and noble one symbolized by the lotus",
+      "origin_tag": "Pure Tamil"
+    },
+    {
+      "tamil": "தாமரைமன்னன்",
+      "english": "Thaamaraimannan",
+      "gender": "Male",
+      "meaning": "King of pure and noble stature like the lotus",
+      "origin_tag": "Pure Tamil"
+    },
+    {
+      "tamil": "தாமரைக்குமரன்",
+      "english": "Thaamaraikkumaran",
+      "gender": "Male",
+      "meaning": "Youthful prince likened to a fresh lotus",
+      "origin_tag": "Pure Tamil"
+    },
+    {
+      "tamil": "தாமரைக்காவலன்",
+      "english": "Thaamaraikkaavalan",
+      "gender": "Male",
+      "meaning": "Guardian of purity and prosperity",
+      "origin_tag": "Pure Tamil"
+    },
+    {
+      "tamil": "தாமரைக்கதிர்",
+      "english": "Thaamaraikkadhir",
+      "gender": "Male",
+      "meaning": "Sunbeam that awakens the lotus",
+      "origin_tag": "Pure Tamil"
+    },
+    {
+      "tamil": "தாமரைச்சுடர்",
+      "english": "Thaamaraichudar",
+      "gender": "Male",
+      "meaning": "Radiant flame shining like a lotus",
+      "origin_tag": "Pure Tamil"
+    },
+    {
+      "tamil": "தாமரைத்தலைவன்",
+      "english": "Thaamaraithalaivan",
+      "gender": "Male",
+      "meaning": "Distinguished leader of pure character",
+      "origin_tag": "Pure Tamil"
+    },
+    {
+      "tamil": "தாமரைத்தென்றல்",
+      "english": "Thaamaraitthendral",
+      "gender": "Male",
+      "meaning": "Gentle southern breeze carrying lotus fragrance",
+      "origin_tag": "Pure Tamil"
+    },
+    {
+      "tamil": "தாமரைத்தோழன்",
+      "english": "Thaamaraithozhan",
+      "gender": "Male",
+      "meaning": "Loyal companion pure as a lotus",
+      "origin_tag": "Pure Tamil"
+    },
+    {
+      "tamil": "தாமரைப்புலவன்",
+      "english": "Thaamaraippulavan",
+      "gender": "Male",
+      "meaning": "Learned poet celebrated like the lotus",
+      "origin_tag": "Pure Tamil"
+    },
+    {
+      "tamil": "தாமரைப்பண்ணன்",
+      "english": "Thaamaraippannan",
+      "gender": "Male",
+      "meaning": "Melodious and cultured patron",
+      "origin_tag": "Pure Tamil"
+    },
+    {
+      "tamil": "தாமரைப்பூவன்",
+      "english": "Thaamaraippoovan",
+      "gender": "Male",
+      "meaning": "One graced with the beauty of the lotus blossom",
+      "origin_tag": "Pure Tamil"
+    },
+    {
+      "tamil": "தாமரைமணி",
+      "english": "Thaamaraimani",
+      "gender": "Male",
+      "meaning": "Precious gem nestled in a lotus",
+      "origin_tag": "Pure Tamil"
+    },
+    {
+      "tamil": "தாமரைமுதல்வன்",
+      "english": "Thaamaraimudhalvan",
+      "gender": "Male",
+      "meaning": "Foremost and pure-hearted leader",
+      "origin_tag": "Pure Tamil"
+    },
+    {
+      "tamil": "தாமரைமைந்தன்",
+      "english": "Thaamaraimaindhan",
+      "gender": "Male",
+      "meaning": "Son of purity and grace",
+      "origin_tag": "Pure Tamil"
+    },
+    {
+      "tamil": "தாமரைவண்ணன்",
+      "english": "Thaamaraivannan",
+      "gender": "Male",
+      "meaning": "One with the luminous hue of a lotus",
+      "origin_tag": "Pure Tamil"
+    },
+    {
+      "tamil": "தாமரைவேலன்",
+      "english": "Thaamaraivelan",
+      "gender": "Male",
+      "meaning": "Spear-bearer associated with the lotus",
+      "origin_tag": "Pure Tamil"
+    },
+    {
+      "tamil": "தாமரைநம்பி",
+      "english": "Thaamarainambi",
+      "gender": "Male",
+      "meaning": "Virtuous and noble man symbolized by the lotus",
+      "origin_tag": "Pure Tamil"
+    },
+    {
+      "tamil": "தாமரைநெஞ்சன்",
+      "english": "Thaamarainenjan",
+      "gender": "Male",
+      "meaning": "One with a heart as pure as a lotus",
+      "origin_tag": "Pure Tamil"
+    },
+    {
+      "tamil": "தாமரையழகன்",
+      "english": "Thaamaraiyazhagan",
+      "gender": "Male",
+      "meaning": "Handsome one with lotus-like grace",
+      "origin_tag": "Pure Tamil"
+    },
+    {
+      "tamil": "தாமரையரசன்",
+      "english": "Thaamaraiyarasan",
+      "gender": "Male",
+      "meaning": "King adorned with the lotus emblem",
+      "origin_tag": "Pure Tamil"
+    },
+    {
+      "tamil": "தாமரையமுதன்",
+      "english": "Thaamaraiyamudhan",
+      "gender": "Male",
+      "meaning": "Sweet as nectar drawn from the lotus",
+      "origin_tag": "Pure Tamil"
+    },
+    {
+      "tamil": "தாமரையினியன்",
+      "english": "Thaamaraiyiniyan",
+      "gender": "Male",
+      "meaning": "Gentle and pleasant one like a lotus",
+      "origin_tag": "Pure Tamil"
+    },
+    {
+      "tamil": "தாரன்",
+      "english": "Thaaran",
+      "gender": "Male",
+      "meaning": "Wearer of the royal flower garland",
+      "origin_tag": "Sangam"
+    },
+    {
+      "tamil": "தார்க்கோ",
+      "english": "Thaarkko",
+      "gender": "Male",
+      "meaning": "King wearing the garland of victory",
+      "origin_tag": "Pure Tamil"
+    },
+    {
+      "tamil": "தார்க்கண்ணன்",
+      "english": "Thaarkkannan",
+      "gender": "Male",
+      "meaning": "Watchful leader of the vanguard",
+      "origin_tag": "Pure Tamil"
+    },
+    {
+      "tamil": "தார்க்குமரன்",
+      "english": "Thaarkkumaran",
+      "gender": "Male",
+      "meaning": "Young warrior adorned with a floral garland",
+      "origin_tag": "Pure Tamil"
+    },
+    {
+      "tamil": "தார்க்காவலன்",
+      "english": "Thaarkkaavalan",
+      "gender": "Male",
+      "meaning": "Protector of the vanguard",
+      "origin_tag": "Pure Tamil"
+    },
+    {
+      "tamil": "தார்க்கதிர்",
+      "english": "Thaarkkadhir",
+      "gender": "Male",
+      "meaning": "Radiant light of the garlanded leader",
+      "origin_tag": "Pure Tamil"
+    },
+    {
+      "tamil": "தார்ச்செல்வன்",
+      "english": "Thaarchelvan",
+      "gender": "Male",
+      "meaning": "Prosperous heir graced with a victory garland",
+      "origin_tag": "Pure Tamil"
+    },
+    {
+      "tamil": "தார்ச்செழியன்",
+      "english": "Thaarchezhiyan",
+      "gender": "Male",
+      "meaning": "Flourishing Pandya-style noble wearing a garland",
+      "origin_tag": "Sangam"
+    },
+    {
+      "tamil": "தார்ச்சுடர்",
+      "english": "Thaarchudar",
+      "gender": "Male",
+      "meaning": "Shining beacon at the forefront",
+      "origin_tag": "Pure Tamil"
+    },
+    {
+      "tamil": "தார்த்தலைவன்",
+      "english": "Thaarthalaivan",
+      "gender": "Male",
+      "meaning": "Commander of the vanguard",
+      "origin_tag": "Sangam"
+    },
+    {
+      "tamil": "தார்த்தோழன்",
+      "english": "Thaarthozhan",
+      "gender": "Male",
+      "meaning": "Trusted companion in the front ranks",
+      "origin_tag": "Pure Tamil"
+    },
+    {
+      "tamil": "தார்மன்னன்",
+      "english": "Thaarmannan",
+      "gender": "Male",
+      "meaning": "Monarch adorned with royal garlands",
+      "origin_tag": "Sangam"
+    },
+    {
+      "tamil": "தார்மாறன்",
+      "english": "Thaarmaaran",
+      "gender": "Male",
+      "meaning": "Valiant warrior-king wearing a floral wreath",
+      "origin_tag": "Sangam"
+    },
+    {
+      "tamil": "தார்மார்பன்",
+      "english": "Thaarmaarban",
+      "gender": "Male",
+      "meaning": "Broad-chested hero wearing a garland",
+      "origin_tag": "Sangam"
+    },
+    {
+      "tamil": "தார்மணி",
+      "english": "Thaarmani",
+      "gender": "Male",
+      "meaning": "Jewel of the vanguard",
+      "origin_tag": "Pure Tamil"
+    },
+    {
+      "tamil": "தார்முதல்வன்",
+      "english": "Thaarmudhalvan",
+      "gender": "Male",
+      "meaning": "Foremost chief of the front ranks",
+      "origin_tag": "Pure Tamil"
+    },
+    {
+      "tamil": "தார்மைந்தன்",
+      "english": "Thaarmaindhan",
+      "gender": "Male",
+      "meaning": "Brave son of the garlanded lineage",
+      "origin_tag": "Pure Tamil"
+    },
+    {
+      "tamil": "தார்வேந்தன்",
+      "english": "Thaarvendhan",
+      "gender": "Male",
+      "meaning": "Sovereign crowned with a royal garland",
+      "origin_tag": "Sangam"
+    },
+    {
+      "tamil": "தார்வளவன்",
+      "english": "Thaarvalavan",
+      "gender": "Male",
+      "meaning": "Chola-style ruler adorned with a garland",
+      "origin_tag": "Sangam"
+    },
+    {
+      "tamil": "தார்வேலன்",
+      "english": "Thaarvelan",
+      "gender": "Male",
+      "meaning": "Garlanded spear-wielding hero",
+      "origin_tag": "Pure Tamil"
+    },
+    {
+      "tamil": "தார்வல்லவன்",
+      "english": "Thaarvallavan",
+      "gender": "Male",
+      "meaning": "Mighty and skilled vanguard leader",
+      "origin_tag": "Pure Tamil"
+    },
+    {
+      "tamil": "தார்நம்பி",
+      "english": "Thaarnambi",
+      "gender": "Male",
+      "meaning": "Noble gentleman adorned with a garland",
+      "origin_tag": "Pure Tamil"
+    },
+    {
+      "tamil": "தார்நெஞ்சன்",
+      "english": "Thaarnenjan",
+      "gender": "Male",
+      "meaning": "Courageous one who leads the front line",
+      "origin_tag": "Pure Tamil"
+    },
+    {
+      "tamil": "தாரழகன்",
+      "english": "Thaarazhagan",
+      "gender": "Male",
+      "meaning": "Handsome hero wearing a flower garland",
+      "origin_tag": "Pure Tamil"
+    },
+    {
+      "tamil": "தாரரசன்",
+      "english": "Thaararasan",
+      "gender": "Male",
+      "meaning": "King celebrated with victory garlands",
+      "origin_tag": "Pure Tamil"
+    },
+    {
+      "tamil": "தானையன்",
+      "english": "Thaanaiyan",
+      "gender": "Male",
+      "meaning": "Warrior belonging to a mighty host",
+      "origin_tag": "Sangam"
+    },
+    {
+      "tamil": "தானைக்கோ",
+      "english": "Thaanaikko",
+      "gender": "Male",
+      "meaning": "Sovereign commander of an army",
+      "origin_tag": "Sangam"
+    },
+    {
+      "tamil": "தானைக்கண்ணன்",
+      "english": "Thaanaikkannan",
+      "gender": "Male",
+      "meaning": "Guiding eye of the army",
+      "origin_tag": "Pure Tamil"
+    },
+    {
+      "tamil": "தானைக்குமரன்",
+      "english": "Thaanaikkumaran",
+      "gender": "Male",
+      "meaning": "Young prince leading the troops",
+      "origin_tag": "Pure Tamil"
+    },
+    {
+      "tamil": "தானைக்காவலன்",
+      "english": "Thaanaikkaavalan",
+      "gender": "Male",
+      "meaning": "Guardian and protector of the army",
+      "origin_tag": "Pure Tamil"
+    },
+    {
+      "tamil": "தானைச்செல்வன்",
+      "english": "Thaanaichelvan",
+      "gender": "Male",
+      "meaning": "Pride and wealth of the warrior host",
+      "origin_tag": "Pure Tamil"
+    },
+    {
+      "tamil": "தானைச்செழியன்",
+      "english": "Thaanaichezhiyan",
+      "gender": "Male",
+      "meaning": "Flourishing commander of mighty forces",
+      "origin_tag": "Sangam"
+    },
+    {
+      "tamil": "தானைத்தலைவன்",
+      "english": "Thaanaithalaivan",
+      "gender": "Male",
+      "meaning": "Chief general of the army",
+      "origin_tag": "Sangam"
+    },
+    {
+      "tamil": "தானைத்தோழன்",
+      "english": "Thaanaithozhan",
+      "gender": "Male",
+      "meaning": "Comrade-in-arms of the warrior host",
+      "origin_tag": "Pure Tamil"
+    },
+    {
+      "tamil": "தானைமன்னன்",
+      "english": "Thaanaimannan",
+      "gender": "Male",
+      "meaning": "King commanding a great army",
+      "origin_tag": "Sangam"
+    },
+    {
+      "tamil": "தானைமாறன்",
+      "english": "Thaanaimaaran",
+      "gender": "Male",
+      "meaning": "Fearless warrior-king of the host",
+      "origin_tag": "Sangam"
+    },
+    {
+      "tamil": "தானைமார்பன்",
+      "english": "Thaanaimaarban",
+      "gender": "Male",
+      "meaning": "Stalwart hero who shields the army",
+      "origin_tag": "Sangam"
+    },
+    {
+      "tamil": "தானைமறவன்",
+      "english": "Thaanaimaravan",
+      "gender": "Male",
+      "meaning": "Valiant Sangam warrior of the troops",
+      "origin_tag": "Sangam"
+    },
+    {
+      "tamil": "தானைமுதல்வன்",
+      "english": "Thaanaimudhalvan",
+      "gender": "Male",
+      "meaning": "Foremost captain of the host",
+      "origin_tag": "Pure Tamil"
+    },
+    {
+      "tamil": "தானைமைந்தன்",
+      "english": "Thaanaimaindhan",
+      "gender": "Male",
+      "meaning": "Brave son of the warrior ranks",
+      "origin_tag": "Pure Tamil"
+    },
+    {
+      "tamil": "தானைவேந்தன்",
+      "english": "Thaanaivendhan",
+      "gender": "Male",
+      "meaning": "Emperor of a mighty army",
+      "origin_tag": "Sangam"
+    },
+    {
+      "tamil": "தானைவளவன்",
+      "english": "Thaanaivalavan",
+      "gender": "Male",
+      "meaning": "Prosperous leader of great forces",
+      "origin_tag": "Sangam"
+    },
+    {
+      "tamil": "தானைவல்லவன்",
+      "english": "Thaanaivallavan",
+      "gender": "Male",
+      "meaning": "Mighty strategist of the army",
+      "origin_tag": "Pure Tamil"
+    },
+    {
+      "tamil": "தானைவேலன்",
+      "english": "Thaanaivelan",
+      "gender": "Male",
+      "meaning": "Spear-bearing commander of the host",
+      "origin_tag": "Pure Tamil"
+    },
+    {
+      "tamil": "தானைநம்பி",
+      "english": "Thaanainambi",
+      "gender": "Male",
+      "meaning": "Noble and trusted leader of the troops",
+      "origin_tag": "Pure Tamil"
+    },
+    {
+      "tamil": "தாழைவேந்தன்",
+      "english": "Thaazhaivendhan",
+      "gender": "Male",
+      "meaning": "Lord of the coastal screw-pine (Thaazhai) groves",
+      "origin_tag": "Pure Tamil"
+    },
+    {
+      "tamil": "தாழையன்",
+      "english": "Thaazhaiyan",
+      "gender": "Male",
+      "meaning": "One belonging to the fragrant coastal Neythal land",
+      "origin_tag": "Pure Tamil"
+    },
+    {
+      "tamil": "தாழைக்கோ",
+      "english": "Thaazhaikko",
+      "gender": "Male",
+      "meaning": "Chieftain of the coastal Thaazhai shores",
+      "origin_tag": "Pure Tamil"
+    },
+    {
+      "tamil": "தாழைக்கண்ணன்",
+      "english": "Thaazhaikkannan",
+      "gender": "Male",
+      "meaning": "Graceful one from the Thaazhai-lined coast",
+      "origin_tag": "Pure Tamil"
+    },
+    {
+      "tamil": "தாழைக்குமரன்",
+      "english": "Thaazhaikkumaran",
+      "gender": "Male",
+      "meaning": "Youthful prince of the coastal groves",
+      "origin_tag": "Pure Tamil"
+    },
+    {
+      "tamil": "தாழைச்செல்வன்",
+      "english": "Thaazhaichelvan",
+      "gender": "Male",
+      "meaning": "Prosperous son of the Neythal coast",
+      "origin_tag": "Pure Tamil"
+    },
+    {
+      "tamil": "தாழைச்செழியன்",
+      "english": "Thaazhaichezhiyan",
+      "gender": "Male",
+      "meaning": "Flourishing leader of the coastal lands",
+      "origin_tag": "Pure Tamil"
+    },
+    {
+      "tamil": "தாழைத்தென்றல்",
+      "english": "Thaazhaitthendral",
+      "gender": "Male",
+      "meaning": "Refreshing sea breeze scented with Thaazhai blooms",
+      "origin_tag": "Pure Tamil"
+    },
+    {
+      "tamil": "தாழைமன்னன்",
+      "english": "Thaazhaimannan",
+      "gender": "Male",
+      "meaning": "King of the fragrant coastal region",
+      "origin_tag": "Pure Tamil"
+    },
+    {
+      "tamil": "தாழைமாறன்",
+      "english": "Thaazhaimaaran",
+      "gender": "Male",
+      "meaning": "Valiant hero of the Neythal shores",
+      "origin_tag": "Pure Tamil"
+    },
+    {
+      "tamil": "தாழைமணி",
+      "english": "Thaazhaimani",
+      "gender": "Male",
+      "meaning": "Precious jewel of the coastal groves",
+      "origin_tag": "Pure Tamil"
+    },
+    {
+      "tamil": "தாழைவளவன்",
+      "english": "Thaazhaivalavan",
+      "gender": "Male",
+      "meaning": "Bountiful ruler of the coastal landscape",
+      "origin_tag": "Pure Tamil"
+    },
+    {
+      "tamil": "தாழைநம்பி",
+      "english": "Thaazhainambi",
+      "gender": "Male",
+      "meaning": "Noble and virtuous man of the Neythal land",
+      "origin_tag": "Pure Tamil"
+    },
+    {
+      "tamil": "தாழையழகன்",
+      "english": "Thaazhaiyazhagan",
+      "gender": "Male",
+      "meaning": "Handsome one likened to the coastal Thaazhai bloom",
+      "origin_tag": "Pure Tamil"
+    },
+    {
+      "tamil": "தாழையெழிலன்",
+      "english": "Thaazhaiyezhilan",
+      "gender": "Male",
+      "meaning": "Graceful and charming one of the coastal groves",
+      "origin_tag": "Pure Tamil"
+    }
+  ]
+}
