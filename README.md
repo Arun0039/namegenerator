@@ -1,0 +1,2 @@
+# namegenerator
+generate the name
